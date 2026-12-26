@@ -1,0 +1,16 @@
+{
+ "latest": "0.1.115",
+ "notes": "Stonewake 0.1.115 - Squads tab (polish round, step 5)\n\n- New Squads tab on the bottom bar (Q): every grown-up who can fight, grouped by squad.\n  - Per squad: Draft or Release the whole squad, and set its stance (Guard, Hold, Charge) in one click.\n  - Per person: melee and bow skill, stance, drafted or not, and a picker to move them to another squad (or none).\n    Click a name to select them.\n  - Draft everyone / Release everyone at the top.\n- Help: the Squads and stances page and the keys list mention the new tab.\n- This ends the polish round (title screen, world map screen, clean-up, help and alerts, squads).",
+ "files": [
+  {
+   "name": "Stonewake-game.zip",
+   "size": 74819312,
+   "sha256": "72131902740ce570cf6780a9a479d5a0cca8a66f4dd7e79264619cec6d4e07e0",
+   "url": "https://raw.githubusercontent.com/rokheine91-bot/stonewake-updates/main/files/0.1.115/Stonewake-game.zip",
+   "parts": [
+    "https://raw.githubusercontent.com/rokheine91-bot/stonewake-updates/main/files/0.1.115/Stonewake-game.zip.part00"
+   ]
+  }
+ ],
+ "sig": "IUu/WwgGdZG6uOhedxeZCHJyyxrt244H59Ugpfqi5hkTdtyvZEJjp/H+zmDYcdcM4xJJsmkpZFo8xATFUXlPCA=="
+}
