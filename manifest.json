@@ -1,0 +1,16 @@
+{
+ "latest": "0.1.235",
+ "notes": "Stonewake 0.1.235 - More varied land for new colonies\n\nNew colonies get a new map generator (your existing colonies keep exactly the land they have):\n- Lakes: bigger lakes with natural, wavy shores, most of all in the Lakeland.\n- Rivers can now run north to south as well as west to east, with long lazy bends, and are three to four cells wide.\n- The big forest can grow along any side of the land (sometimes two), not only the west.\n- Dense woods grow inside the land as well, most in the Forest.\n- Woods lean to one kind of tree: a pine wood, a birch grove, an oak and hickory wood, willows by the lakes, or an\n  even mix, so no two woods look quite the same.\n- The number of hills varies a little from land to land.",
+ "files": [
+  {
+   "name": "Stonewake-game.zip",
+   "size": 77493873,
+   "sha256": "db1f851d265388240a06d8829688c782fd384da98faf58e4d0287deda689b5fd",
+   "url": "https://raw.githubusercontent.com/rokheine91-bot/stonewake-updates/main/files/0.1.235/Stonewake-game.zip",
+   "parts": [
+    "https://raw.githubusercontent.com/rokheine91-bot/stonewake-updates/main/files/0.1.235/Stonewake-game.zip.part00"
+   ]
+  }
+ ],
+ "sig": "XYQMSpL2ogVFNtIhCrQYBQvy/Saz59BGGMdDuqzGjjjee2QRMEXLQFApQ7qklJR2sP/IBNoO58eg6do35JLOBA=="
+}
